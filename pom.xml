@@ -4,3 +4,8 @@
   <artifactId>greeting-cli</artifactId>
   <version>1.0-SNAPSHOT</version>
 </project>
+<properties>
+    <java.version>1.8</java.version>
+    <selenium.version>4.6.0</selenium.version>
+    <testng.version>7.4.0</testng.version>
+</properties>
